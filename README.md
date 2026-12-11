@@ -15,3 +15,7 @@ The server runs on http://localhost:3000
 - GET /courses - list of all 6 courses
 - POST /register - register for a course (name, email, phone, courseId)
 - GET /registrations - list of all registrations
+
+---
+
+Built by [Faiq Imran](https://faiq-portfolio-production.up.railway.app/) — Full Stack Developer at Arcignite Solutions.
